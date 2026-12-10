@@ -4,8 +4,8 @@ This is **your own copy** of the project repository for *Shortest Path, Longest 
 Your solutions live here, and this repository is also your portfolio piece once the project ends.
 
 **Quick links**
-- Problem lists, points and leaderboard: [APP LINK]
-- Resources and weekly pages: [RESOURCES LINK]
+- Problem lists, points and leaderboard: https://wids26-splw.streamlit.app/
+- Resources and weekly pages: https://github.com/KJ-ai139/WiDS2026-Shortest-Path-Longest-Wait-Why-Finding-the-Best-Route-Is-Hard
 
 ## Before you start
 
